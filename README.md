@@ -30,4 +30,4 @@ Using the initial code provided:
 7. Share your server in class next week!
 
 ## Render link
-[Enter your Render link here]
+[Enter your Render link here] https://random-generator-1.onrender.com/
