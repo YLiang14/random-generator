@@ -1,2 +1,24 @@
-<h1>{{title}}</h1>
-<p>Welcome to {{title}}</p>
+<div class="magic-8-ball-container">
+  <h1>{{title}}</h1>
+
+  <div class="magic-8-ball">
+    <div class="ball-outer">
+      <div class="ball-inner">
+        <div class="answer-display">
+          <p id="answer-text">{{answer}}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button id="shake-btn" class="shake-button">Shake Ball</button>
+  </div>
+
+  <div class="instructions">
+    <p>Think of a yes/no question, then shake the ball!</p>
+  </div>
+
+ 
+  <input type="hidden" id="all-answers" value="{{answersCsv}}" />
+</div>
